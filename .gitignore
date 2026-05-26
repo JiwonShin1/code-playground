@@ -148,3 +148,6 @@ coverage/
 # Local development
 local_config.yml
 dev_secrets.yml
+
+# youtube-to-md output
+transcripts/
